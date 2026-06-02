@@ -1,0 +1,6 @@
+{
+  "name": "Exploratory Data Analysis Playground",
+  "description": "An interactive, full-featured Exploratory Data Analysis (EDA) application that guides users to ask meaningful questions, examine data structures, visualize distributions, detect anomalies, execute real statistical hypothesis tests, identify data health issues, and consult an AI Data Scientist Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
